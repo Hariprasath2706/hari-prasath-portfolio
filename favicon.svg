@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B0B0D"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" letter-spacing="1" fill="url(#gold)">HP</text>
+  <defs>
+    <linearGradient id="gold" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1D89B"/>
+      <stop offset="50%" stop-color="#D4AF5A"/>
+      <stop offset="100%" stop-color="#9A7830"/>
+    </linearGradient>
+  </defs>
+</svg>
